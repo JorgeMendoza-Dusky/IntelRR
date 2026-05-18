@@ -1,0 +1,13 @@
+Fitness: 3701.58 | Tiempo: 4.60s
+Fitness: 10310.09 | Tiempo: 6.26s
+Fitness: 3725.55 | Tiempo: 4.97s
+Fitness: 3245.40 | Tiempo: 15.38s
+Fitness: 999999.00 | Tiempo: 3.11s
+Fitness: 999999.00 | Tiempo: 3.12s
+Fitness: 999999.00 | Tiempo: 3.11s
+Fitness: 999999.00 | Tiempo: 3.20s
+Fitness: 999999.00 | Tiempo: 3.13s
+Fitness: 999999.00 | Tiempo: 3.12s
+Fitness: 999999.00 | Tiempo: 3.12s
+Fitness: 3632.63 | Tiempo: 4.55s
+Fitness: 14304.10 | Tiempo: 6.29s
